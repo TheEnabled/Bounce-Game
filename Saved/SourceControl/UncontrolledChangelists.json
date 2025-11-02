@@ -1,0 +1,20 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"I:/UNREAL PROJECTS/UnrealChallenge/Content/Minesweeper.umap",
+				"I:/UNREAL PROJECTS/UnrealChallenge/Content/Bounce.umap",
+				"I:/UNREAL PROJECTS/UnrealChallenge/Content/Interact.uasset",
+				"I:/UNREAL PROJECTS/UnrealChallenge/Content/MyInputMapping.uasset",
+				"I:/UNREAL PROJECTS/UnrealChallenge/Content/InteractA.uasset",
+				"I:/UNREAL PROJECTS/UnrealChallenge/Content/Jump.uasset",
+				"I:/UNREAL PROJECTS/UnrealChallenge/Content/PawnPlayer.uasset",
+				"C:/Program Files/Epic Games/UE_5.6/Engine/Content/BasicShapes/Sphere.uasset",
+				"I:/UNREAL PROJECTS/UnrealChallenge/Content/InteractAndJump.uasset"
+			]
+		}
+	]
+}
